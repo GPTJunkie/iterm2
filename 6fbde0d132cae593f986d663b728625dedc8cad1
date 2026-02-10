@@ -1,0 +1,23 @@
+docs/prompt_engineering/output_formatting_control.md
+  748ef5a80166132e 1-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.1",
+  "base_commit_sha": "6fbde0d132cae593f986d663b728625dedc8cad1",
+  "prompts": {
+    "748ef5a80166132e": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "fb39e28f-22bf-4cb6-806b-10801d84e954",
+        "model": "gemini-2.5-flash"
+      },
+      "human_author": "GPTJunkie <info@gptjunkie.com>",
+      "messages": [],
+      "total_additions": 60,
+      "total_deletions": 0,
+      "accepted_lines": 60,
+      "overriden_lines": 0
+    }
+  }
+}
